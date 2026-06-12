@@ -1,0 +1,90 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.nav-bar{
+    background-color: #9fc5f8;
+    color: white;
+    height: 50px;
+    width: 100%;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: sans-serif;
+}
+.city{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding-right: 20px;
+}
+.san-jose{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px;
+    gap: 400px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.icon{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+}
+.small-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.weather{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+    gap: 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding: 20px;
+    background-color:#eeeeee ;
+}
+.day{
+    font-size: 30px;
+}
+.temp-number{
+    justify-content: space-between;
+}
+
+.cookie {
+    display: flex;
+    align-items: center;
+    position: fixed;
+    border: 4px solid black;
+    padding: 20px;
+    height: 150px;
+    width: 800px;
+    gap: 20px;
+    background-color:#eeeeee ;
+    font-size: 20px;
+    font-family: sans-serif;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.cookie-icon{
+    height: 100px;
+    width: 100px;
+}
+.btn{
+    background-color:#9fc5f8;
+    box-shadow: 3px 3px black;
+    height: 30px;
+    width: 300px;
+    font-size: 20px;
+    font-family: sans-serif;
+}

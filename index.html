@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dojo Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-bar">
+        <h1>Dojo Weather</h1>
+        <ul class="city" onclick= "alert ('Loading weather report ...')">
+            <li>Burbank</li>
+            <li>Chicago</li>
+            <li>Dallas</li>
+        </ul>
+    </div>
+    <div class="main-container">
+        <div class="san-jose">
+            <h2>San Jose</h2>
+            <p>show temperature in
+                <select class="temp" onchange="changeTemp (this.value)">
+                    <option value="C">°C</option>
+                    <option value="F">°F</option>
+                </select>
+            </p>
+        </div>
+        <div class="small-container">
+            <div class="weather">
+                <p class="day">Today</p>
+                <img src="/icons/rain.png" alt="rain" class="icon"/>
+                <p>some rain</p>
+                <div class="temp-number">
+                <span class="high-temp1">24</span> 
+                <span class="low-temp1">18</span> 
+                </div>
+            </div>
+            <div class="weather">
+                <p class="day">Tomorrow</p>
+                <img src="/icons/sun.png" alt="sun" class="icon"/>
+                <p>some sun</p>
+                <div class="temp-number">
+                <span class="high-temp2">27</span> 
+                <span class="low-temp2">19</span> 
+                </div>
+            </div>
+            <div class="weather">
+                <p class="day">Friday</p>
+                <img src="/icons/clouds.png" alt="cloud" class="icon"/>
+                <p>some clouds</p>
+                <div class="temp-number">
+                <span class="high-temp3">21</span> 
+                <span class="low-temp3">16</span> 
+                </div>
+            </div>
+            <div class="weather">
+                <p class="day">Saturday</p>
+                <img src="/icons/sun.png" alt="sun" class="icon"/>
+                <p>some sun</p>
+                <div class="temp-number">
+                <span class="high-temp4">26</span> 
+                <span class="low-temp4">21</span> 
+                </div>
+            </div>
+        </div>
+        <div class="cookie">
+            <img src="icons/cookie.png" alt="cookie" class="cookie-icon">
+            <div>
+                <p>Stop! Cookie time</p>
+                <p>We use cookies (sadly not the edible ones) to personalize content and ads, to provide social media features and to analyse our traffic. <a href="">Read more...</a></p>
+            </div>
+            <button onclick="removeMessage(this)" class="btn">I Accept</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
